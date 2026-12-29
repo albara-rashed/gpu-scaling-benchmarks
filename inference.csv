@@ -1,0 +1,3 @@
+row,gpus,tok_s,ttft_ms,itl_ms
+A,8,1269,1943,23
+B,8,1268,5024,20

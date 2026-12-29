@@ -1,0 +1,6 @@
+model,MAPE_pct,median_APE_pct,max_APE_pct,omit_one_min_MAPE,omit_one_max_MAPE
+Amdahl,4.326,3.716,8.257,3.54,4.8
+USL,4.326,3.716,8.257,3.54,4.8
+Linear,16.607,7.744,46.048,10.719,19.401
+Quadratic,2.572,1.02,10.405,1.006,2.976
+Ideal doubling,16.981,7.988,47.315,10.914,19.836
